@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I ❤️ U</title>
+
+<style>
+body {
+  margin: 0;
+  background: #0f0f1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+}
+
+.line {
+  position: absolute;
+  width: 6px;
+  height: 0;
+  background: white;
+  top: -100px;
+  animation: grow 1.5s forwards;
+}
+
+.left { left: -60px; }
+.right { right: -60px; }
+
+@keyframes grow {
+  to { height: 200px; }
+}
+
+.text {
+  font-size: 60px;
+  opacity: 0;
+  animation: show 1s forwards 1.5s;
+}
+
+@keyframes show {
+  to { opacity: 1; }
+}
+
+.heart {
+  color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="line left"></div>
+  <div class="line right"></div>
+
+  <div class="text">
+    I <span class="heart">❤️</span> U
+  </div>
+</div>
+
+</body>
+</html>
